@@ -1,4 +1,5 @@
 ## Hi there 👋
+I like to code and do some cool stuff.
 
 <!--
 **rMacBG/rMacBG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
